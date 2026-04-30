@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<style>
+
+    body {
+        margin: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: burlywood;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .kotak1{
+        width: 100%;
+        height: 80%;
+        background-color: burlywood;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* padding-top: 5%; */
+    }
+
+    .kotak2 {
+        width: 100%;
+        height: 20%;
+        background-color: burlywood;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+    }
+
+    .card {
+        width: 40%;
+        height: auto;
+        background-color: white;
+        border-radius: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 10px 20px black;
+
+    }
+
+    .cardatas {
+        width: 100%;
+        height: 50%;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .icon {
+        height: 100%;
+        width: 30%;
+        background-size: cover;
+    }
+
+    .cardbawah {
+        width: 100%;
+        height: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 64px;
+        
+    }
+
+    .username {
+        height: 10%;
+        width: 50%;
+        border-radius: 30px;
+        font-size: 20px;
+        padding: 15px;
+        border-color: lightsalmon;
+    }   
+
+    .password {
+        height: 10%;
+        width: 50%;
+        border-radius: 30px;
+        font-size: 20px;
+        padding: 15px;
+        border-color: lightsalmon;
+    }   
+
+    .btn{
+        padding: 16px 52px;
+        border-radius: 30px;
+        border-style: none;
+        background-color: burlywood;
+        font-size: 17.8px;
+        font-weight: bold;
+    }
+
+    .cardbtn {
+        width: 53.5%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+    }
+
+    .divkiri {
+        height: 70%;
+        width: 80%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .divkanan {
+        width: 20%;
+        background-color: black;
+        color: white;
+        padding: 18px 0px;
+        display: flex;
+        justify-content: center;
+        border-radius: 30px 0 0 0;
+    }
+
+    .ig,.tiktok,.wa ,.qrcode{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ig img,.tiktok img, .wa img {width: 50px;}
+    .qrcode img {width: 100px;}
+    p {font-size: 20px; font-weight: bold;}
+
+</style>
+<body>
+    <div class="kotak1">
+        <div class="card">
+            <div class="cardatas">
+                <img src="img/logo.png" alt="" class="icon">
+            </div>
+            <div class="cardbawah">
+                <input type="text" name="" id="" class="username" placeholder="Username"><br>
+                <input type="text" name="" id="" class="password" placeholder="Password"><br>
+                <div class="cardbtn">
+                    <button type="submit" class="btn" >LOGIN</button>
+                    <a href="login2.html">Lupa Password ?</a>
+                </div>
+                
+
+            </div>
+        </div>
+    </div>
+    <div class="kotak2">
+        <div class="divkiri">
+            <div class="ig">
+                <img src="img/ig.png" alt="">
+                <p>KOPICU</p>
+            </div>
+            <div class="tiktok">
+                <img src="img/tiktok.png" alt="">
+                <p>KOPICU</p>
+            </div>
+            <div class="wa">
+                <img src="img/wa.png" alt="">
+                <p>08123456789</p>
+            </div>
+        </div>
+        <div class="divkanan">
+            <div class="qrcode">
+                <img src="img/qrcode.png" alt="">
+                <p>SCAN ME</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
